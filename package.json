@@ -1,0 +1,21 @@
+{
+  "name": "iryouhi-note",
+  "version": "0.1.0",
+  "private": true,
+  "description": "医療費ノート — 医療費の領収書を家族ごとにまとめ、国税庁の医療費集計フォーム（Excel）に書き出す。セルフメディケーション税制との比べ方、作成コーナーで医療費を入れる順番、親を手伝う人の手順書。通信なし。",
+  "license": "MIT",
+  "author": "proofgauge",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node core/scripts/build.js",
+    "check-build": "node core/scripts/build.js --check",
+    "demo": "node core/scripts/demo.js",
+    "release": "node core/scripts/release.js",
+    "e2e": "node core/scripts/e2e.mjs",
+    "sources": "node core/scripts/sources.js",
+    "e2e:personas": "node core/scripts/e2e-personas.mjs round-latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

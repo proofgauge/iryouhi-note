@@ -1,0 +1,29 @@
+{
+ "tool": "iryouhi",
+ "zip": [
+  [
+   "examples/demo-household.json",
+   "examples/練習用の家族（架空）.json"
+  ],
+  [
+   "examples/import-example.json",
+   "examples/取り込み用JSONの例.json"
+  ],
+  [
+   "examples/paste-example.txt",
+   "examples/貼り付けの例.txt"
+  ],
+  [
+   "examples/ocr-example.json",
+   "examples/写真の読み取り結果の例.json"
+  ],
+  [
+   "skills/iryouhi-import/SKILL.md",
+   "grok/SKILL.md"
+  ],
+  [
+   "core/schema/import.schema.json",
+   "grok/import.schema.json"
+  ]
+ ]
+}
