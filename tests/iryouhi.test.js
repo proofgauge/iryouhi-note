@@ -12,7 +12,7 @@ test('医療費ノートの画面: 医療費・国の様式・作成コーナー
   const v = M.newVault(); v.settings.role = 'self';
   assert.deepEqual(SN.steps.visibleTabs(v), ['home', 'medical', 'kc', 'forms', 'guides', 'tebiki', 'settings']);
   for (const t of ['pension', 'business', 'nencho', 'docs', 'result']) { assert.ok(!SN.tools.hasTab(t), t); assert.ok(SN.tools.whereTab(t), t + ' の行き先'); }
-  assert.equal(SN.tools.whereTab('nencho').id, 'nenmatsu'); assert.equal(SN.tools.whereTab('pension').id, 'shinkoku');
+  assert.equal(SN.tools.whereTab('nencho').id, 'nenmatsu'); assert.equal(SN.tools.whereTab('pension').id, 'nenkin');
   assert.ok(SN.tools.hasForm('iryou-shukei') && SN.tools.hasForm('selfmed-meisai') && !SN.tools.hasForm('shushi'));
   assert.equal(SN.tool.nta, true); assert.equal(SN.tool.key, 'iryouhi-note.v1');
 });

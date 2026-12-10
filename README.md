@@ -12,7 +12,7 @@
 
 ## 使い始める
 
-1. 配布の zip（`iryouhi-note-v0.1.1.zip`）を「すべて展開」します。
+1. 配布の zip（`iryouhi-note-v0.1.2.zip`）を「すべて展開」します。
 2. 中の **`医療費ノート.html` をダブルクリック** します（Edge・Chrome・Firefox などで開きます）。
 3. 「自分や家族の医療費をまとめる／親の医療費をまとめるのを手伝う」から1つ選びます。
 
@@ -51,7 +51,7 @@
 
 ```
 npm test              # 単体テスト（node --test）
-npm run release       # site/ と release/iryouhi-note-v0.1.1.zip を作る
+npm run release       # site/ と release/iryouhi-note-v0.1.2.zip を作る
 npm run e2e           # zip を展開し、ヘッドレス Chrome で file:// から操作（通信なしも確認）
 npm run e2e:personas  # 使う人になって最初から使ってみる（docs/ux_trial/）
 ```
