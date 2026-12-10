@@ -1,4 +1,4 @@
-# 医療費ノート（iryouhi-note）v0.1
+# 医療費ノート（iryouhi-note）v0.1 — 令和8年分（2026年分）対応
 
 病院や薬局の領収書を、家族ごとに **1つのファイル** にまとめる道具です。
 まとめた医療費は、国税庁の **医療費集計フォーム（Excel）** にそのまま書き出せます。作成コーナー（国の申告書作成ページ）で、そのファイルを読み込みます。
@@ -12,7 +12,7 @@
 
 ## 使い始める
 
-1. 配布の zip（`iryouhi-note-v0.1.0.zip`）を「すべて展開」します。
+1. 配布の zip（`iryouhi-note-v0.1.1.zip`）を「すべて展開」します。
 2. 中の **`医療費ノート.html` をダブルクリック** します（Edge・Chrome・Firefox などで開きます）。
 3. 「自分や家族の医療費をまとめる／親の医療費をまとめるのを手伝う」から1つ選びます。
 
@@ -51,7 +51,7 @@
 
 ```
 npm test              # 単体テスト（node --test）
-npm run release       # site/ と release/iryouhi-note-v0.1.0.zip を作る
+npm run release       # site/ と release/iryouhi-note-v0.1.1.zip を作る
 npm run e2e           # zip を展開し、ヘッドレス Chrome で file:// から操作（通信なしも確認）
 npm run e2e:personas  # 使う人になって最初から使ってみる（docs/ux_trial/）
 ```
